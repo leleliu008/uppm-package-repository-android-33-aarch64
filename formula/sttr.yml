@@ -1,0 +1,5 @@
+summary: A command-line tool to perform various operations on string
+webpage: https://github.com/abhimanyu003/sttr
+version: 0.2.30
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/sttr-0.2.30-android-33-arm64-v8a.release.tar.xz
+bin-sha: 929e13d163db9c432425e50b90704baccc6450d51d3bc9e7a52bec50881a274d

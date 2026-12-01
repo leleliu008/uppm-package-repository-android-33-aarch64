@@ -1,5 +1,5 @@
 summary: Data compression library
 webpage: https://www.nongnu.org/lzip/lzlib.html
-version: 1.14
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2025.01.23/lzlib-1.14-android-33-arm64-v8a.release.tar.xz
-bin-sha: e4180254f96d087ad87550d3029b347257470deb47178f4e72519155528a4512
+version: 1.16
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/lzlib-1.16-android-33-arm64-v8a.release.tar.xz
+bin-sha: 27aba8649d544972775e9969cd2f1a748f9e8024d933f7b6dc9d8cac39a7ee68

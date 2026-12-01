@@ -1,5 +1,5 @@
 summary: Speex audio processing library
 webpage: https://github.com/xiph/speexdsp
 version: 1.2.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2025.01.23/libspeexdsp-1.2.1-android-33-arm64-v8a.release.tar.xz
-bin-sha: 62d2809a929c9ba3fcb371ee90ad5c2fa21773bdcfcdea35752b800df5b2f6ce
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/libspeexdsp-1.2.1-android-33-arm64-v8a.release.tar.xz
+bin-sha: 0678f57dd3cd9dbbf2790981afe86edeb4cdfc66842f4ac767e141e384220eeb

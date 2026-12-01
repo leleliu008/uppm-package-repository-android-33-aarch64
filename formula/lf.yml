@@ -1,5 +1,5 @@
 summary: Terminal file manager
 webpage: https://github.com/gokcehan/lf
-version: r26
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2025.01.23/lf-r26-android-33-arm64-v8a.release.tar.xz
-bin-sha: 2a63ebcd2f8c0372c683e6ccc6ae8dba8314538f209c01a29bfed0ca0caa052b
+version: r42
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/lf-r42-android-33-arm64-v8a.release.tar.xz
+bin-sha: 589c9e5c74de6d50f58abfc7faf5b68c1b9546d0bc03f3596d9b64b62eea4c22

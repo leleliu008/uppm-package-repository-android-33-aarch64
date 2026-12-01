@@ -1,0 +1,5 @@
+summary: Super fast C++ logging library
+webpage: https://github.com/gabime/spdlog
+version: 1.17.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/libspdlog-1.17.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: d95b19b3787c290d68969d69dbb6e9ae0a1279efe43d6c0c34a5b91ad5b0e4d4

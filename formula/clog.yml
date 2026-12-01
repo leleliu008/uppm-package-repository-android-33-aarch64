@@ -1,5 +1,5 @@
 summary: Colorized pattern-matching log tail utility
 webpage: https://taskwarrior.org/docs/clog/
 version: 1.3.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2025.01.23/clog-1.3.0-android-33-arm64-v8a.release.tar.xz
-bin-sha: 297cc2882d2e16234c790e051ed6d739605ae910a366296b2537df5d9c136313
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/clog-1.3.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: 9526c12ab04995a817ba22c7aa9bb412a52f00ba1add3bfcb76401cc5eb9b69a

@@ -1,5 +1,5 @@
-summary: Generate C-based recognizers from regular expressions
+summary: A free and open-source lexer generator for C/C++, Go and Rust with a focus on generating fast code
 webpage: https://re2c.org/
-version: 3.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2025.01.23/re2c-3.1-android-33-arm64-v8a.release.tar.xz
-bin-sha: 6cb88e0c0206232871fd365fa57f60b0730719a0b7bc1625da75a4f66cab729b
+version: 4.6
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/re2c-4.6-android-33-arm64-v8a.release.tar.xz
+bin-sha: b2373c80a2262d02ff41902fc3d895dc5f704e4f12d8e99a779db1b537d64030

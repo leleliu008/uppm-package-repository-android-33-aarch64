@@ -1,5 +1,5 @@
 summary: Codec library for encoding and decoding AV1 video streams
 webpage: https://aomedia.googlesource.com/aom
-version: 3.11.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2025.01.23/libaom-3.11.0-android-33-arm64-v8a.release.tar.xz
-bin-sha: a4fdf8c7f3bda69b20f012884c3d3be2ac1271f1ba58f0223331bad00ed63e7f
+version: 3.15.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/libaom-3.15.3-android-33-arm64-v8a.release.tar.xz
+bin-sha: 1241ca3174859194f3a8c3967769ce0587fcfac34742ea4e9b53b88d59e18314

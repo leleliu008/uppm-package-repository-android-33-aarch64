@@ -1,5 +1,5 @@
 summary: DCE compatible Universally Unique Identifier library
-webpage: https://github.com/util-linux/util-linux
+webpage: https://mirrors.edge.kernel.org/
 version: 2.40.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2025.01.23/libmount-2.40.2-android-33-arm64-v8a.release.tar.xz
-bin-sha: ad068a381f8868f9ce6731c347f8ae6cb733959c48fb073f865d5996b1680245
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/libmount-2.40.2-android-33-arm64-v8a.release.tar.xz
+bin-sha: 3505bc4a1472fc63aeb2477aa3a36366ee8e5802b17c6b6f3b86d0ea6f8866c2

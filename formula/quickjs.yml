@@ -1,5 +1,5 @@
 summary: A small and embeddable JavaScript engine
-webpage: https://bellard.org/quickjs
-version: 2024.01.13
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2025.01.23/quickjs-2024.01.13-android-33-arm64-v8a.release.tar.xz
-bin-sha: a166d04d35c5e4af3d476de132f3263ed0f045bf0f389a563ee01e256f93f462
+webpage: https://bellard.org/quickjs/
+version: 2026.06.04
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/quickjs-2026.06.04-android-33-arm64-v8a.release.tar.xz
+bin-sha: 94d846be655b52201bf882c85f25378bc9d3a3a00a00a38b6218e6505521c2b2

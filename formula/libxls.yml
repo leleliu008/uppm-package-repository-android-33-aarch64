@@ -1,0 +1,5 @@
+summary: Read binary Excel files from C/C++
+webpage: https://github.com/libxls/libxls
+version: 1.6.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/libxls-1.6.4-android-33-arm64-v8a.release.tar.xz
+bin-sha: 6ce0d0395217b88b35a62e699fb3d4dff87e6113f5eeacadfe4edb1b20a80697

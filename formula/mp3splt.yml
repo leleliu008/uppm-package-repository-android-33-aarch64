@@ -1,0 +1,5 @@
+summary: A command-line tool to split MP3 and Ogg Vorbis files
+webpage: https://mp3splt.sourceforge.net/mp3splt_page/home.php
+version: 2.6.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/mp3splt-2.6.2-android-33-arm64-v8a.release.tar.xz
+bin-sha: eeac9415b46f4d3047ebe4ff1381d46c1d556c93a74c28e1751d1f2c9a584a0c

@@ -1,5 +1,5 @@
 summary: Command-line tool for manipulating Ogg files
 webpage: https://www.xiph.org/oggz/
-version: 1.1.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2025.01.23/oggz-1.1.1-android-33-arm64-v8a.release.tar.xz
-bin-sha: 98b99c695fc7c044e340f5e685d55b27f0c1b47a04056426e5cf69a7628bfcfb
+version: 1.1.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/oggz-1.1.3-android-33-arm64-v8a.release.tar.xz
+bin-sha: cd7e20b3096ff90e045227dcf6964da234badd9abf8dc57e263f2f9a6eedd6f3

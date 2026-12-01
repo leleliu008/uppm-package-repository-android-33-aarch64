@@ -1,5 +1,5 @@
 summary: A source code spell checker
 webpage: https://github.com/crate-ci/typos
-version: 1.22.9
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2025.01.23/typos-1.22.9-android-33-arm64-v8a.release.tar.xz
-bin-sha: ff5355fd516e3d89f9f53202edf619b530fc2822e4b034b02b7486ade2d2578f
+version: 1.52.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/typos-1.52.2-android-33-arm64-v8a.release.tar.xz
+bin-sha: a7a5faf49ce082efe7a40ec15e099a3d7dad2a34540282749e05a05b2f8f12bb

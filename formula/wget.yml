@@ -1,5 +1,5 @@
 summary: A free, open-source, command-line tool that is used to download files from web servers using HTTP, HTTPS, FTP protocols
 webpage: https://www.gnu.org/software/wget
 version: 1.25.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2025.01.23/wget-1.25.0-android-33-arm64-v8a.release.tar.xz
-bin-sha: d4e0018f1038fb3733bdb75874554063bc47752b1a05b8ce206b1a8fe4e3c662
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/wget-1.25.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: 2d16d5366b79a9be1a5d7307744d3c8a9205ca9d74c30ede1cf15b12d546a704

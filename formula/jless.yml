@@ -1,0 +1,5 @@
+summary: A command-line JSON viewer designed for reading, exploring, and searching through JSON data
+webpage: https://jless.io/
+version: 0.9.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/jless-0.9.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: e89084ae7d2fcc6f549b423eddcd02948d062b840e525604a347d1a1314d1d05

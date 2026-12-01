@@ -1,5 +1,5 @@
 summary: A collections of easy to use command-line utilities
 webpage: https://github.com/leleliu008/C-examples
-version: 2025.01.23
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2025.01.23/easyutils-2025.01.23-android-33-arm64-v8a.release.tar.xz
-bin-sha: 11cae188f8836e4b69397dccffb431bb7ac25e21cd4e52cbcc878e57d93cd572
+version: 2026.11.17
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/easyutils-2026.11.17-android-33-arm64-v8a.release.tar.xz
+bin-sha: 3e71ebe8c390fe5c10bc9ad16ce970d7cdc7011c3966603ac92b5d2ee0b85864
