@@ -1,5 +1,5 @@
 summary: Syntax-aware linter for prose
 webpage: https://vale.sh/
-version: 3.27.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/vale-3.27.0-android-33-arm64-v8a.release.tar.xz
-bin-sha: 91945436325a7e2be8d40c1ab3f01052b06ca2dbde2ffe9ddcddf8529a23aa21
+version: 3.29.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/vale-3.29.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: 49821eecd3595511dfffe30e20e5f1447e9d1ca4707af5494e974f7259165850

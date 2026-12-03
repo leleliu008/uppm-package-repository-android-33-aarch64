@@ -1,5 +1,5 @@
 summary: Adds spatial SQL capabilities to SQLite
 webpage: https://www.gaia-gis.it/fossil/libspatialite/index
 version: 5.1.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/libspatialite-5.1.0-android-33-arm64-v8a.release.tar.xz
-bin-sha: 9a608c12161eb4b0baf00e06408bfeb2dd7da3f5286274e061776d616fb5c9c0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libspatialite-5.1.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: 320facf36553ebe4f7cc29a9ebe6f755d1b73a6199b7a28c3b0e16fb3d8be573

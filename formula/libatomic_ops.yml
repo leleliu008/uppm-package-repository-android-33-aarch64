@@ -1,5 +1,5 @@
 summary: Implementations for atomic memory update operations
 webpage: https://github.com/bdwgc/libatomic_ops
 version: 7.10.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/libatomic_ops-7.10.0-android-33-arm64-v8a.release.tar.xz
-bin-sha: bd2e24e8678b230f6d14555c3c3f6de77b4f576fb3e52c736b0fa8638ffc01e1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libatomic_ops-7.10.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: d40a99b48b44410ed264f8c55c9b16440817fbe77cd7cefa05f0aa63738e419f

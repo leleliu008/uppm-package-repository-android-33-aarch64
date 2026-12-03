@@ -1,5 +1,5 @@
 summary: ODBC 3 connectivity for UNIX
 webpage: https://www.unixodbc.org/
 version: 2.3.14
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/unixodbc-2.3.14-android-33-arm64-v8a.release.tar.xz
-bin-sha: 703febf107ab9c7678462989a350c368307fa70273fb05fa17d49c4f3be68803
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/unixodbc-2.3.14-android-33-arm64-v8a.release.tar.xz
+bin-sha: 5e2c4e8fb3d89568fb93889c4ec8633e23249e9517b9de78a7dde3f1ec5b1a66

@@ -1,5 +1,5 @@
 summary: A user-friendly launcher for Bazel
 webpage: https://github.com/bazelbuild/bazelisk
-version: 1.30.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/bazelisk-1.30.0-android-33-arm64-v8a.release.tar.xz
-bin-sha: 93a31b222dcd2bbcd7541643e7d9cb5b545187606d02e86e150d3c1e46002c92
+version: 1.31.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/bazelisk-1.31.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: 38a1d671bec3800638d76e5b48d8b1db3dae7e7a499fc18debed035771910402

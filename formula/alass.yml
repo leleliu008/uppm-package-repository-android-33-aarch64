@@ -1,5 +1,5 @@
 summary: Automatic Language-Agnostic Subtitle Synchronization
 webpage: https://github.com/kaegi/alass
 version: 2.0.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/alass-2.0.0-android-33-arm64-v8a.release.tar.xz
-bin-sha: 7eafd861cdb931f1d5e8905be1d2468ab3d0315af17068ae2874941232a8b2f4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/alass-2.0.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: e26f384ff8ea2452d3c8a91fabdb73f565e59575b904d170a2608a1ce9cfbbbc

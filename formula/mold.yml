@@ -1,5 +1,5 @@
 summary: Modern Linker
 webpage: https://github.com/rui314/mold
 version: 3.0.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/mold-3.0.0-android-33-arm64-v8a.release.tar.xz
-bin-sha: fe6afd18df17ff269c081ab3ca95f66f101f0ca168dff65170f81b276c81061e
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/mold-3.0.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: 8b603eaafbd0d1e776e1175039ddf856198c73da3a60e41b477777f4422aa9ec

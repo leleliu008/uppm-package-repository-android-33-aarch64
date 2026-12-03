@@ -1,5 +1,5 @@
 summary: Adaptive Entropy Coding implementing Golomb-Rice algorithm
 webpage: https://github.com/Deutsches-Klimarechenzentrum/libaec
 version: 1.1.8
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/libaec-1.1.8-android-33-arm64-v8a.release.tar.xz
-bin-sha: 42ca120bc5f9bfb6426a0149aae505a1f9bdc7fd623184a24549a640577e06b7
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libaec-1.1.8-android-33-arm64-v8a.release.tar.xz
+bin-sha: 6b6732d96871c2c46646b9c92d2c20387c26ef495d7171c905c4ee68309e96fd

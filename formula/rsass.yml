@@ -1,5 +1,5 @@
 summary: Sass reimplemented in rust with nom
 webpage: https://github.com/kaj/rsass
 version: 0.29.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/rsass-0.29.2-android-33-arm64-v8a.release.tar.xz
-bin-sha: 73625ccf4d306281b511591a81fd9ae5286d308e37614c87763750eb40d0ae02
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/rsass-0.29.2-android-33-arm64-v8a.release.tar.xz
+bin-sha: 5f4baac69a406ac53d277bf57c5dce0a2f3623f2fc232102b81cd23376d7b3ff

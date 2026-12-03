@@ -1,5 +1,5 @@
 summary: Palette quantization library extracted from pnquant2
 webpage: https://pngquant.org/lib
 version: 4.4.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/libimagequant-4.4.1-android-33-arm64-v8a.release.tar.xz
-bin-sha: 52a7c2adf9e9259eb746840e4530187515cf3745de7951078934644ff6538710
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libimagequant-4.4.1-android-33-arm64-v8a.release.tar.xz
+bin-sha: 241b2292522ae3e97bdca3d48fe00918b822553770ddbf8eac3d494b756bb5f3

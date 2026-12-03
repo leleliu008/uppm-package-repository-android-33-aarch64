@@ -1,5 +1,5 @@
 summary: Library for manipulating disk partition tables
 webpage: https://mirrors.edge.kernel.org/
 version: 2.40.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/libfdisk-2.40.2-android-33-arm64-v8a.release.tar.xz
-bin-sha: 72643ab8a12342c9c15ab4a70ed1d6bfa3a0ef2e307343a43d2598dc72eca7e6
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libfdisk-2.40.2-android-33-arm64-v8a.release.tar.xz
+bin-sha: 307b51907169218e393e05a2faed6972b5cbc7ff1e6b32f7dfb4f3358068f7a6

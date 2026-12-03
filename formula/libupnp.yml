@@ -1,5 +1,5 @@
 summary: Portable UPnP development kit
 webpage: https://pupnp.sourceforge.io/
-version: 22.2.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/libupnp-22.2.2-android-33-arm64-v8a.release.tar.xz
-bin-sha: 3d9d262259779dd055d6cafe99d2cd99f24a40be89e157870f105edcdb597f15
+version: 22.3.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libupnp-22.3.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: 9107f87443291e19342fff2940f4127486309968f1b918797f3fb3943b5b9879

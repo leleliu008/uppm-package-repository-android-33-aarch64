@@ -1,5 +1,5 @@
 summary: A post-modern modal text editor
 webpage: https://helix-editor.com/
 version: 25.07.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/helix-25.07.1-android-33-arm64-v8a.release.tar.xz
-bin-sha: 9e1c0151b9d4207272b04251ac5e645e6a737cf6612fcbcdd573783e96511e01
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/helix-25.07.1-android-33-arm64-v8a.release.tar.xz
+bin-sha: 1af83c767eea2bc5c10631d134c726f97150dbbf0d25d31ec96db1f460b5b3e9

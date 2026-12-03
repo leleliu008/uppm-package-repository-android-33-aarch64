@@ -1,5 +1,5 @@
 summary: A command-line tool to create modern online books from Markdown files
 webpage: https://rust-lang.github.io/mdBook/
 version: 0.5.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/mdbook-0.5.4-android-33-arm64-v8a.release.tar.xz
-bin-sha: 90ba5c99977552e33a9a424b9ee01dd00300e04860cc9727abeefbe07f4b8d42
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/mdbook-0.5.4-android-33-arm64-v8a.release.tar.xz
+bin-sha: fd86ac9be2fef452772790de7202ea42bfe33fa4c9a46bd93a0cac419ed4898a

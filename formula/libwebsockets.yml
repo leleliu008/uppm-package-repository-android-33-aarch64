@@ -1,5 +1,5 @@
 summary: A flexible, lightweight pure C library for implementing modern network protocols easily with a tiny footprint, using a nonblocking event loop
 webpage: https://libwebsockets.org/
 version: 5.1.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/libwebsockets-5.1.0-android-33-arm64-v8a.release.tar.xz
-bin-sha: 0e10b7023db40d10080238176dc2943820a9c3ae31b6efe688322492dda7a874
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libwebsockets-5.1.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: 0c7d05907f9261926e7407bbbc4dd0ebfdc386e9e87e9f5fc6c1eb3ca379af4f

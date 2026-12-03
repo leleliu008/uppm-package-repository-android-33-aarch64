@@ -1,5 +1,5 @@
 summary: Parse HTML at the command-line
 webpage: https://github.com/EricChiang/pup
-version: 2026.11.16
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/pup-2026.11.16-android-33-arm64-v8a.release.tar.xz
-bin-sha: 05d514b78febcce279c2a61ebd2c2191c03351757f28f2aa2b5c447ac2ed6816
+version: 2026.12.03
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/pup-2026.12.03-android-33-arm64-v8a.release.tar.xz
+bin-sha: 775fd289df0a2ab7a0e095136805039b8155d404425cd56336d10ef53de7adb2

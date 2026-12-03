@@ -1,5 +1,5 @@
 summary: (Arguably) the best yacc variant
 webpage: https://invisible-island.net/byacc/
 version: 20260126
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/byacc-20260126-android-33-arm64-v8a.release.tar.xz
-bin-sha: 1e606c12ee2943c10148bcac4f37c585b079ea725ac65e86b9b72a669f11f0ed
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/byacc-20260126-android-33-arm64-v8a.release.tar.xz
+bin-sha: d8f666f1aa743ff9cb976f7dda718fc2dddf9d87a91cadc68b63d4c05a13635b

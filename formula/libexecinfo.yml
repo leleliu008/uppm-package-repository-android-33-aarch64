@@ -1,5 +1,5 @@
 summary: A quick-n-dirty BSD licensed clone of backtrace facility found in the GNU libc
 webpage: https://github.com/leleliu008/libexecinfo
-version: 2026.11.17
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/libexecinfo-2026.11.17-android-33-arm64-v8a.release.tar.xz
-bin-sha: ed656f356466d212631317073d718741f0df1a611ce7929038765cc9e27eeffd
+version: 2026.12.03
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libexecinfo-2026.12.03-android-33-arm64-v8a.release.tar.xz
+bin-sha: 3f679304e413ccb933b2307ab9062d8f68916b15fdf0da93f779127836746704

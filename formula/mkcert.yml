@@ -1,5 +1,5 @@
 summary: Simple tool to make locally trusted development certificates
 webpage: https://github.com/FiloSottile/mkcert
 version: 1.4.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/mkcert-1.4.4-android-33-arm64-v8a.release.tar.xz
-bin-sha: 08a4399204af702c0b6ef760894584726ca0377f5678ff5003e9b974412e9643
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/mkcert-1.4.4-android-33-arm64-v8a.release.tar.xz
+bin-sha: 9ec5fe3cc95f3a71023223016bc8ce2a580eb2c4377d9b46435fa4f8155d4fe9

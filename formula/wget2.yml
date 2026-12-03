@@ -1,5 +1,5 @@
 summary: Successor of GNU Wget, a file and recursive website downloader
 webpage: https://www.gnu.org/software/wget
 version: 2.3.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/wget2-2.3.0-android-33-arm64-v8a.release.tar.xz
-bin-sha: c0e7db1a9dad2cd627f7f067fef3d485b3eb681ab76fb5593064d72583db10c1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/wget2-2.3.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: e4a88a009b6c1ffdda39458c85d87e036432a821080d77f7dba245dd3518a01e

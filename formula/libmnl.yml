@@ -1,5 +1,5 @@
 summary: Minimalistic Netlink Library based Linux kernel interfaces
 webpage: https://netfilter.org/projects/libmnl
 version: 1.0.5
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/libmnl-1.0.5-android-33-arm64-v8a.release.tar.xz
-bin-sha: b2d0a75ade65ef19f08969e2e209d9402ebbe7f4353d639d6bdb099dfe007619
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libmnl-1.0.5-android-33-arm64-v8a.release.tar.xz
+bin-sha: d0431134d02a5725c4bb915bfce7cdc21d34080d9eea0adb35278fd04e244ef3

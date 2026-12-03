@@ -1,5 +1,5 @@
 summary: An interpreter for PostScript and PDF
 webpage: https://www.ghostscript.com/
 version: 10.08.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/ghostscript-10.08.0-android-33-arm64-v8a.release.tar.xz
-bin-sha: 8dc7bb750ebef0c33bd08d73c48c63feeb6f200d505693ee3c131ac3952b3777
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/ghostscript-10.08.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: 0fb8bbb545d5c632254288a928423b902b352cc94d51bd96012a687cf079f7c4

@@ -1,5 +1,5 @@
 summary: X.Org Display Manager Control Protocol library
 webpage: https://xorg.freedesktop.org/
 version: 1.1.5
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/libxdmcp-1.1.5-android-33-arm64-v8a.release.tar.xz
-bin-sha: 0271f69a6dacdabbb02c675006fcc6e617f2e2c8ae2cbe0d32ed45cb8548121e
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libxdmcp-1.1.5-android-33-arm64-v8a.release.tar.xz
+bin-sha: f74fb75a86f0fcfe5c6ec68bfbcc948c9faa3bee47749da0b58b0b22c9a138fc

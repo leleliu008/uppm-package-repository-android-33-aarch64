@@ -1,5 +1,5 @@
 summary: A few command-line utilities for working with desktop entries
 webpage: https://wiki.freedesktop.org/www/Software/desktop-file-utils/
 version: 0.29
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/desktop-file-utils-0.29-android-33-arm64-v8a.release.tar.xz
-bin-sha: a1a48a96df59475a106fed2beaf89d4171b6764901e46663eb9f21990acf7021
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/desktop-file-utils-0.29-android-33-arm64-v8a.release.tar.xz
+bin-sha: 3cd2e9e23a447057cbda0f1b3e6f14f19a63e05c27965808a922f1beaa8125ba

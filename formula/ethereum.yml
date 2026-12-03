@@ -1,5 +1,5 @@
 summary: Go implementation of the Ethereum protocol
 webpage: https://geth.ethereum.org/
 version: 1.15.5
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/ethereum-1.15.5-android-33-arm64-v8a.release.tar.xz
-bin-sha: 503d5fe56ec2c8c35e66b9e8f1999f802305b99281fbffbdaae3e10de57a2a43
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/ethereum-1.15.5-android-33-arm64-v8a.release.tar.xz
+bin-sha: 16cf287efb2ae543776b0412fc50d5bb7fa420e6c82c67edba06cf2e3c2b7cd0

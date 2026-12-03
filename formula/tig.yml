@@ -1,5 +1,5 @@
 summary: Text interface for Git repositories
 webpage: https://jonas.github.io/tig
 version: 2.6.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/tig-2.6.1-android-33-arm64-v8a.release.tar.xz
-bin-sha: ed50779aec63e14dec308f8e2e3bb9fd7743443c1f40f6f1b45135f761a28008
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/tig-2.6.1-android-33-arm64-v8a.release.tar.xz
+bin-sha: c382c039326156322d24593340f5a7df00310032b459368a2b58fddedaaa7124

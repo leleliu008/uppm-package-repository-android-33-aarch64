@@ -1,5 +1,5 @@
 summary: Subtitle renderer for the ASS/SSA subtitle format
 webpage: https://github.com/libass/libass
 version: 0.17.5
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/libass-0.17.5-android-33-arm64-v8a.release.tar.xz
-bin-sha: 5b6ab1cdf3f6ee14282700928f9577fb92b1d2fbf3e0271657badb7edb2014c2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libass-0.17.5-android-33-arm64-v8a.release.tar.xz
+bin-sha: 5ef9eb15747be7838a3c8222c8a752a0cb2c2c7af1ab4ef540f8ce5611309695

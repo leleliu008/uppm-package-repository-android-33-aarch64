@@ -1,5 +1,5 @@
 summary: ASN.1 structure parser library
 webpage: https://www.gnu.org/software/libtasn1
 version: 4.21.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/libtasn1-4.21.0-android-33-arm64-v8a.release.tar.xz
-bin-sha: 16a984c5edd99a7d40830285f600d92103b53eb49721bab4fbde7780a6957e26
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libtasn1-4.21.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: 7c57e7952e52076849b8200e9c1db2c1289371ca70100150cb1756678c213cab

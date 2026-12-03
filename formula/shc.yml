@@ -1,5 +1,5 @@
 summary: Shell Script Compiler
 webpage: https://neurobin.github.io/shc
 version: 4.0.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/shc-4.0.3-android-33-arm64-v8a.release.tar.xz
-bin-sha: 90bf2726ac6214667b7dfd6c0913ad36f92508c7b081c75735dfd8038e432a79
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/shc-4.0.3-android-33-arm64-v8a.release.tar.xz
+bin-sha: d3fac1bfd7f8a88c0449d62a054736dba5071658c304b6384125a3fb8c7e5bf4

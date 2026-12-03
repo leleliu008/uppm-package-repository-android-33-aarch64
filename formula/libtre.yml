@@ -1,5 +1,5 @@
 summary: Lightweight, POSIX-compliant regular expression (regex) library
 webpage: https://github.com/laurikari/tre
 version: 0.9.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/libtre-0.9.0-android-33-arm64-v8a.release.tar.xz
-bin-sha: 66fc8efda245e60b18a472b87305bb5f52c77a5b4b67b047dca493550d1a60b0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libtre-0.9.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: 0176b2cd3b20aa695b6c66475c3774f517909c72ab330e4baf777a7f7765104c

@@ -1,5 +1,5 @@
 summary: Portable 128-bit SIMD intrinsics
 webpage: https://github.com/Maratyszcza/psimd
-version: 2026.11.16
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/psimd-2026.11.16-android-aarch64.release.tar.xz
-bin-sha: 345ca320c0fa7fba1327ae91cd7dbb9fae6e2477d67ddaf8699a0f25a2e7985f
+version: 2026.12.03
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/psimd-2026.12.03-android-aarch64.release.tar.xz
+bin-sha: c21532f9945bf436b736986f2dcc04eca46ddec2e9720caae731736e2103029e

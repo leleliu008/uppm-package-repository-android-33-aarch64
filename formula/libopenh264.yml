@@ -1,5 +1,5 @@
 summary: Open Source H.264 Codec
 webpage: https://github.com/cisco/openh264
 version: 2.7.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/libopenh264-2.7.0-android-33-arm64-v8a.release.tar.xz
-bin-sha: a511ed049e3932372a3cd444e9127c925b43a0e8b7207cf1345f5f61b95f45ea
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libopenh264-2.7.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: 656ae5c565c87024a8714a0708559044dd0c2fa4bd420a1fa93690b60f380ac0

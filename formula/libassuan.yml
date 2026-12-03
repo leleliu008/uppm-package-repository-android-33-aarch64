@@ -1,5 +1,5 @@
 summary: Assuan IPC Library
 webpage: https://www.gnupg.org/related_software/libassuan
 version: 3.0.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/libassuan-3.0.2-android-33-arm64-v8a.release.tar.xz
-bin-sha: abccf5557b5d702a3dee3513e55cd5b168b40e2009eedf947e24065d9fa2dad7
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libassuan-3.0.2-android-33-arm64-v8a.release.tar.xz
+bin-sha: b22cb5d84dbbe368aff17f521725ac15043027bfebf82ae79cd0d0af0f8e0db0

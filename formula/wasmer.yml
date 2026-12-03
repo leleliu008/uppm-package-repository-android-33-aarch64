@@ -1,5 +1,5 @@
 summary: The Universal WebAssembly Runtime
 webpage: https://wasmer.io
 version: 7.5.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/wasmer-7.5.0-android-33-arm64-v8a.release.tar.xz
-bin-sha: 0f38a32569b0c53396711956f9583f445b550022536d757f7071c308bc578d61
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/wasmer-7.5.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: c35e7890766b0c9c5a34f412b1107401721bca7d8a0d64966eb89f735ead23bc

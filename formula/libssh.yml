@@ -1,5 +1,5 @@
 summary: C library SSHv1/SSHv2 client and server protocols
 webpage: https://www.libssh.org/
 version: 0.10.6
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/libssh-0.10.6-android-33-arm64-v8a.release.tar.xz
-bin-sha: c21d7503f9d48a46a416f41c4f99ecbd61377ebac494a2d1bdcf402103fd5f38
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libssh-0.10.6-android-33-arm64-v8a.release.tar.xz
+bin-sha: 59477534a5c9bc326da2cfafd106b0073a3d77f167c6cd9d02bbda89de83c74e

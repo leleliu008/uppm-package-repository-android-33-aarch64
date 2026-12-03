@@ -1,5 +1,5 @@
 summary: CDDB server access library
 webpage: https://libcddb.sourceforge.io
 version: 1.3.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/libcddb-1.3.2-android-33-arm64-v8a.release.tar.xz
-bin-sha: 00bbf79deaf3d5405a4c4abdea9b0b7d93ca209eb87aab72a8b0725bef527439
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libcddb-1.3.2-android-33-arm64-v8a.release.tar.xz
+bin-sha: 8430ef8cc5786988a0c87d63e44800361cbd1c86d2e7c909ef483b1734140677

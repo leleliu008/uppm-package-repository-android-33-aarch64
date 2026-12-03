@@ -1,5 +1,5 @@
 summary: Lookup tool for domain names and other internet resources
 webpage: https://github.com/rfc1036/whois
 version: 5.6.6
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/whois-5.6.6-android-33-arm64-v8a.release.tar.xz
-bin-sha: 4072eb87397502290a1c4326250cc32323d541638925e9b1e76b1c9281d24a82
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/whois-5.6.6-android-33-arm64-v8a.release.tar.xz
+bin-sha: 03789427ae6bc1a63f1da8c6b7272cc4e96d10708d02bb523e7fc602d8cd4713

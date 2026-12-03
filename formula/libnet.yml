@@ -1,5 +1,5 @@
 summary: C library for creating IP packets
 webpage: https://github.com/libnet/libnet
 version: 1.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/libnet-1.3-android-33-arm64-v8a.release.tar.xz
-bin-sha: 4b1d141c5a0bce81c09a7071b98f63866f3d7be1090e6ac108afa50df4ef2acd
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libnet-1.3-android-33-arm64-v8a.release.tar.xz
+bin-sha: 89c60094cac30b68c92edf8dd9e4e5f0910b71be1120765eb3af6a114de13e25

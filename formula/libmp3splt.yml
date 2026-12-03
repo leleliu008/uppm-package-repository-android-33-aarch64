@@ -1,5 +1,5 @@
 summary: library to split mp3, ogg, and FLAC files
 webpage: https://mp3splt.sourceforge.net/mp3splt_page/home.php
 version: 0.9.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/libmp3splt-0.9.2-android-33-arm64-v8a.release.tar.xz
-bin-sha: 0aa46a65686e968b87cd85139c70ce264e2b46c8ccf324e62526a4ce85d3484b
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libmp3splt-0.9.2-android-33-arm64-v8a.release.tar.xz
+bin-sha: 0b492743757513ccad13c17fc4d62652b876f86e1b4a9fb18106176302c449b1

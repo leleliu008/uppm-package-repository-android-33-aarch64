@@ -1,5 +1,5 @@
 summary: CBOR protocol implementation for C and others
 webpage: https://github.com/PJK/libcbor
-version: 0.14.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/libcbor-0.14.0-android-33-arm64-v8a.release.tar.xz
-bin-sha: 69d00e39d8626c862188cb5a9400b3f15286c0fa9b51076481ab108ad64eab86
+version: 0.15.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libcbor-0.15.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: 18644bff881729871d5c9b251d2f5978aa17ab1a5da48554892a6333a4c30037

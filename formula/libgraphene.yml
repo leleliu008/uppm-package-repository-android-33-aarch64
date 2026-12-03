@@ -1,5 +1,5 @@
 summary: Thin layer of graphic data types
 webpage: https://ebassi.github.io/graphene/
 version: 1.10.8
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/libgraphene-1.10.8-android-33-arm64-v8a.release.tar.xz
-bin-sha: 31590bed8fd1aef04f60794584d98f37f2d059523a6de64f4689cea5c41d468f
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libgraphene-1.10.8-android-33-arm64-v8a.release.tar.xz
+bin-sha: 9e50c56a17e3a389418ecd834fd3f7a80a17a83db4e0843ed410b31c04df48f1

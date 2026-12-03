@@ -1,5 +1,5 @@
 summary: Anonymizing overlay network for TCP
 webpage: https://www.torproject.org/
 version: 0.4.9.17
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/tor-0.4.9.17-android-33-arm64-v8a.release.tar.xz
-bin-sha: 0118dfdfce6135f3938b688a0bbfeb647d0604bab82c8501ee01f80766d491dc
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/tor-0.4.9.17-android-33-arm64-v8a.release.tar.xz
+bin-sha: b66529827f5f4842b48e9ac50a5f24907856b826980b7fdc540fb042b6039cd9

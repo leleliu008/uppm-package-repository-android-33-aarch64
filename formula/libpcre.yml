@@ -1,5 +1,5 @@
 summary: Perl compatible regular expressions library
 webpage: https://www.pcre.org
 version: 8.45
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/libpcre-8.45-android-33-arm64-v8a.release.tar.xz
-bin-sha: e829503d20103be365b22b6e667f4e4e8e8176a83c95c580b8180d56c903072c
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libpcre-8.45-android-33-arm64-v8a.release.tar.xz
+bin-sha: f7567bcee46dce9797a48c7a28394dfdb3909013046ef12bc2eeaf3a76e11cc6

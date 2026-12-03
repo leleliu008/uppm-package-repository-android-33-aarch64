@@ -1,5 +1,5 @@
 summary: A command-line tool for extracting zip-compressed archives(.zip files)
 webpage: https://infozip.sourceforge.io/UnZip.html
 version: 6.0.28
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/unzip-6.0.28-android-33-arm64-v8a.release.tar.xz
-bin-sha: b27dd103250a81c53618e83e74108cd2347be8d006465d639ac6786877c210bf
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/unzip-6.0.28-android-33-arm64-v8a.release.tar.xz
+bin-sha: 7b54259cc0d60d7c73f4c2f3960baff688c261da2cf468343a03df26d60f5595

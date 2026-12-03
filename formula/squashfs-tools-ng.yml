@@ -1,5 +1,5 @@
 summary: tools to create and extract Squashfs filesystems
 webpage: https://github.com/AgentD/squashfs-tools-ng
 version: 1.3.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/squashfs-tools-ng-1.3.2-android-33-arm64-v8a.release.tar.xz
-bin-sha: 12595e2259514ea548ddcc69d30d835b345d0c0fddea7b6f5a1501b539a54976
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/squashfs-tools-ng-1.3.2-android-33-arm64-v8a.release.tar.xz
+bin-sha: dc7d20f4f7033e4df02f1d092d81d4d2ada9208fa20f63be31d7bf953d49ea7a

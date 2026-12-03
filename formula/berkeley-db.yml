@@ -1,5 +1,5 @@
 summary: A high-performance key/value database
 webpage: https://www.oracle.com/database/technologies/related/berkeleydb.html
 version: 18.1.40
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/berkeley-db-18.1.40-android-33-arm64-v8a.release.tar.xz
-bin-sha: 8735f16e1ee970c84c24696a2561e00236828415fb82153cbb1001ba7ec4fcad
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/berkeley-db-18.1.40-android-33-arm64-v8a.release.tar.xz
+bin-sha: 63b09c39752ccfa4613d1aa099d918e54bc7cab03b5e7d97e3205c9551b3738d

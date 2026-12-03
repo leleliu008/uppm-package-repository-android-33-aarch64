@@ -1,5 +1,5 @@
 summary: base16 encoder and decoder
 webpage: https://github.com/leleliu008/C-examples
-version: 2026.11.16
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/base16-2026.11.16-android-33-arm64-v8a.release.tar.xz
-bin-sha: 5b76ce0505f51da5d97e7c25d0f941a17671a18484c3740b28b6f836e4913927
+version: 2026.12.02
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/base16-2026.12.02-android-33-arm64-v8a.release.tar.xz
+bin-sha: 754399f435ada9ef6c720771a064b2ff776d3e778095414a41c168f6bc85f646

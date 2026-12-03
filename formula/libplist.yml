@@ -1,5 +1,5 @@
 summary: A library to handle Apple Property List format in binary or XML
 webpage: https://libimobiledevice.org/
 version: 2.8.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/libplist-2.8.1-android-33-arm64-v8a.release.tar.xz
-bin-sha: d1cec78bcb5149ea46fd2768ff0ade2c6c87d61ad8e71e82e76fc4494665da01
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libplist-2.8.1-android-33-arm64-v8a.release.tar.xz
+bin-sha: b775b971679c868ee0b8cd4a12fab91d8dd0726a8b29474641a237ca9da74dda

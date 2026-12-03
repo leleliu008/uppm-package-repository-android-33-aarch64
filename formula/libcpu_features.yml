@@ -1,5 +1,5 @@
 summary: Cross platform C99 library to get cpu features at runtime
 webpage: https://github.com/google/cpu_features
 version: 0.11.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/libcpu_features-0.11.0-android-33-arm64-v8a.release.tar.xz
-bin-sha: f41cc800e052d21eda39335787d841b3e7623fb1027438fa8c11eb7eab0a10a5
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libcpu_features-0.11.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: cb64fcfa49887e6a2d8371464885d1a935e1e9098a8fc9f7976050fd53c4a605

@@ -1,5 +1,5 @@
 summary: Copies files into or out of a cpio or tar archive
 webpage: https://www.gnu.org/software/cpio
 version: 2.15
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/cpio-2.15-android-33-arm64-v8a.release.tar.xz
-bin-sha: 7e20a4bd3d1ec71ad39ce119a5aa8cb7a9c3260b9558aec5af3f7262d66ee24d
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/cpio-2.15-android-33-arm64-v8a.release.tar.xz
+bin-sha: dbf08c60489a1d13ceec1c21a5975226f2ccf195ddd68e0d5c769a9beae1df61

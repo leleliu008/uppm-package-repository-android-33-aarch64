@@ -1,5 +1,5 @@
 summary: Compression program with a very high compression ratio
 webpage: http://lrzip.kolivas.org
 version: 0.651
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/lrzip-0.651-android-33-arm64-v8a.release.tar.xz
-bin-sha: ee3af9a06617d7518a064262db0780a60e01a7c4e5788b877b10a7464f239db4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/lrzip-0.651-android-33-arm64-v8a.release.tar.xz
+bin-sha: 33dc55b6d4813fbbfea2f64e000cf9011b012ebd90a8ea60eeedef8737778ad3

@@ -1,5 +1,5 @@
 summary: A Rust implementation of Minisign
 webpage: https://github.com/jedisct1/rsign2
 version: 0.6.5
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/rsign2-0.6.5-android-33-arm64-v8a.release.tar.xz
-bin-sha: 23ab321c3d868e45d3f4e0942cbc4e9c159bc00a537293cbb8b1671c87e2edf1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/rsign2-0.6.5-android-33-arm64-v8a.release.tar.xz
+bin-sha: f7ae39964636579667a7f1827e8450485f639697e364b7a8f84883b9d6daa75c

@@ -1,5 +1,5 @@
 summary: Performance-portable, length-agnostic SIMD with runtime dispatch
 webpage: https://github.com/google/highway
 version: 1.4.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/libhwy-1.4.0-android-33-arm64-v8a.release.tar.xz
-bin-sha: ad4e60deaa0dae3ade8020f07a736d75f82f0ada05a2a865146259f92bd1a16e
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libhwy-1.4.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: c2d6ac11efe706e91552208c55b5055a55f77f4491185d453c820a4b630bd128

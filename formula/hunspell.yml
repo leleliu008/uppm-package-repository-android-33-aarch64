@@ -1,5 +1,5 @@
 summary: A command-line tool for spelling checking and morphological analysing
 webpage: https://hunspell.github.io
 version: 1.7.6
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/hunspell-1.7.6-android-33-arm64-v8a.release.tar.xz
-bin-sha: 2c2061bcabdf6101e6e83ea031082a7d78ab51be547e77ddfea815375d835581
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/hunspell-1.7.6-android-33-arm64-v8a.release.tar.xz
+bin-sha: 2d908601f52db9bd1f0f14b61c1a43c84ea471114182ae4acb5f4737e23b3bda

@@ -1,5 +1,5 @@
 summary: A library for complex text layout
 webpage: https://github.com/HOST-Oman/libraqm
 version: 0.11.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.01.1/libraqm-0.11.0-android-33-arm64-v8a.release.tar.xz
-bin-sha: 8f745ac00a672e9cb665f8ab3ca387a816a573264d8b803d891dc04a80221066
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libraqm-0.11.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: 639d4937b63e61d9be569ddd85f120c25250b0f124a33746e59001a3aa230e30
