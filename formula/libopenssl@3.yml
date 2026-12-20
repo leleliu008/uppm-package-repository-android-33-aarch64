@@ -1,5 +1,5 @@
 summary: Cryptography and SSL/TLS library
 webpage: https://openssl-library.org/
 version: 3.5.10
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libopenssl-3.5.10-android-33-arm64-v8a.release.tar.xz
-bin-sha: b949a17ca11e7e5b08277b722e5c71c6f33712d74b162b928bee11ef2a4dd759
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/libopenssl-3.5.10-android-33-arm64-v8a.release.tar.xz
+bin-sha: 17c1d0ae44c83440d4e38c3f70fd6e912a4465818fdff46edfc78e8fd64bdd8c

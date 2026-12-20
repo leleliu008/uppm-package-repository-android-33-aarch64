@@ -1,5 +1,5 @@
 summary: High quality, portable, open source libm implementation
 webpage: https://openlibm.org
 version: 0.8.8
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/openlibm-0.8.8-android-33-arm64-v8a.release.tar.xz
-bin-sha: 5714beb2a501855a2010e3a966ecf13698b0fa7e49c2b8e917badabccdd07f50
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/openlibm-0.8.8-android-33-arm64-v8a.release.tar.xz
+bin-sha: 1729a46e446cb033339f851bbd80e0a5f8a76c064246c001444c224c5b8a9c62

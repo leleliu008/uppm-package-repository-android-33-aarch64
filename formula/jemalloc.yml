@@ -1,0 +1,5 @@
+summary: Implementation of malloc emphasizing fragmentation avoidance
+webpage: https://jemalloc.net
+version: 5.4.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/jemalloc-5.4.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: 42e029dbacb74ea82b30435a46bd8ceef463450476cb43c886fc2498632a21fd

@@ -1,5 +1,5 @@
 summary: A high performance JSON library written in ANSI C
 webpage: https://github.com/ibireme/yyjson
 version: 0.13.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libyyjson-0.13.0-android-33-arm64-v8a.release.tar.xz
-bin-sha: a7c56cace00cdb343ad46b4642256c0a596ff0a6d736fc2ecbf8be1be3c8f76e
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/libyyjson-0.13.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: aa4ccbd338e362544cb00b733ff969b45165b2ba32174f00d6e8c7f399e6402d

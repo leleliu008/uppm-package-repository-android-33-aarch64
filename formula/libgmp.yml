@@ -1,5 +1,5 @@
 summary: GNU multiple precision arithmetic library
 webpage: https://gmplib.org/
 version: 6.3.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libgmp-6.3.0-android-33-arm64-v8a.release.tar.xz
-bin-sha: fe6706e71686717b843b3495c4ac230881010eda6b883cd197eb4b77e998a9a3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/libgmp-6.3.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: a4406b016c9c3a6da82ea41fdf1f9a3823f4c684e1bbe01467c69ce4bc7c97a2

@@ -1,5 +1,5 @@
 summary: rust implementation of the GNU coreutils
 webpage: https://uutils.github.io/coreutils/
 version: 0.13.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/uutils-coreutils-0.13.0-android-33-arm64-v8a.release.tar.xz
-bin-sha: f4d33c79fe23a6835c3ded53b5db66da6fbba196176b183b9274aed45bbadc8a
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/uutils-coreutils-0.13.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: b9be8cc2ef082ed8c892ab6e216ae0f02304a8ed8b0e61d3d819eedd9ac2ccea

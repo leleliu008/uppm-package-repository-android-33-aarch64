@@ -1,5 +1,5 @@
 summary: Header-only general purpose library
 webpage: https://github.com/redcode/Zeta
-version: 2026.12.02
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.2/zeta-2026.12.02-android-aarch64.release.tar.xz
-bin-sha: e163bedcf0e0a285a89d48bd342484e8dfdc7ba4c045adfba4504f3635bf8d83
+version: 2026.12.20
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.2/zeta-2026.12.20-android-aarch64.release.tar.xz
+bin-sha: 40138032cc66773a1d2aa4bbaf48b2a9c2381bac9d71dbc9e791d0892ff2ad2a

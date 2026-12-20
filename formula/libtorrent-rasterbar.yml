@@ -1,5 +1,5 @@
 summary: An efficient feature complete C++ bittorrent implementation focusing on efficiency and scalability
 webpage: http://libtorrent.org
 version: 2.1.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libtorrent-rasterbar-2.1.3-android-33-arm64-v8a.release.tar.xz
-bin-sha: a2f0cc01b6d2addfc7c583063c5e236d6b94a1b5f9bfc83d3fec152c382f7cdd
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/libtorrent-rasterbar-2.1.3-android-33-arm64-v8a.release.tar.xz
+bin-sha: 8f1a311cac721fd9b8b9a8258af746b7ec526ba28ceff94856412fedbd1779a5

@@ -1,5 +1,5 @@
 summary: C library of Git core methods that is re-entrant and linkable
 webpage: https://libgit2.github.com
-version: 1.9.7
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libgit2-1.9.7-android-33-arm64-v8a.release.tar.xz
-bin-sha: ec4b75d94e57fdc44cfc226a93fd2f9f5c672af8573371317ea47a42914e1e73
+version: 1.9.8
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/libgit2-1.9.8-android-33-arm64-v8a.release.tar.xz
+bin-sha: b0a5f226bd98b2b94026228e82858da1afd258ef8c53318e1da7b8de0e0e5961

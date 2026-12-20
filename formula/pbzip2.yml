@@ -1,5 +1,5 @@
 summary: Parallel bzip2
 webpage: http://compression.great-site.net/pbzip2/
 version: 1.1.13
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/pbzip2-1.1.13-android-33-arm64-v8a.release.tar.xz
-bin-sha: 8c143bc173cccd1b4a2c944a403ddb135cd22dd5be42c557b453cab02c5ef640
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/pbzip2-1.1.13-android-33-arm64-v8a.release.tar.xz
+bin-sha: adb14c90eda80525b61a18aff9f6db171b9d8977d66a37c08c927ae7e5a5d228

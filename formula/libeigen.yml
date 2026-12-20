@@ -1,5 +1,5 @@
 summary: C++ template library for linear algebra (matrices, vectors, numerical solvers, and related algorithms)
 webpage: https://eigen.tuxfamily.org/
 version: 5.0.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libeigen-5.0.1-android-33-arm64-v8a.release.tar.xz
-bin-sha: a8a4c92e8dc25b8141f1ab4a424948ac6fceb1333791b7908176e7f7f3142e2e
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/libeigen-5.0.1-android-33-arm64-v8a.release.tar.xz
+bin-sha: be5153e1ff66b5d9ec44b693c9cccdbb2e451424d59b9bfd65b5f4ddc27fd3a4

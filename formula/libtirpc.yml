@@ -1,5 +1,5 @@
 summary: Port of Sun Transport-Independent RPC library to Linux
 webpage: https://sourceforge.net/projects/libtirpc
 version: 1.3.8
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libtirpc-1.3.8-android-33-arm64-v8a.release.tar.xz
-bin-sha: 313a0fe6e72333c116c3d08a7dcdef09540f0636720b5978c543bdc53959f5c9
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/libtirpc-1.3.8-android-33-arm64-v8a.release.tar.xz
+bin-sha: fcfce112551478ef57f4e89edeb2864b48b131a76e2770c899a325172092f8c7

@@ -1,5 +1,5 @@
 summary: Create and view interactive cheat sheets for *nix commands
 webpage: https://github.com/cheat/cheat
 version: 5.1.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/cheat-5.1.0-android-33-arm64-v8a.release.tar.xz
-bin-sha: c84634ca1d64f4f15ca88a5b7a17db96cbc23b1800a2658345bee0ceebdaaf7a
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/cheat-5.1.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: c563e53b6a4acaebf8eb2983ac1da9195e797d48d93cafb57fd443f27044dc4d

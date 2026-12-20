@@ -1,5 +1,5 @@
 summary: A toolchain generator
 webpage: https://crosstool-ng.github.io
 version: 1.29.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/crosstool-ng-1.29.0-android-33-arm64-v8a.release.tar.xz
-bin-sha: ae0a31a5d33317239c118b7e996b1c8b76e5b0529a1950ca53dbd425705ecf5f
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/crosstool-ng-1.29.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: 76e443120a1e838129f9d7cac4e81d43c139a9335c9b9e36f88f0c6969dfd62d

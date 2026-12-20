@@ -1,5 +1,5 @@
 summary: A Sample Authorization Protocol for X
 webpage: https://xorg.freedesktop.org/
 version: 1.0.12
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libxau-1.0.12-android-33-arm64-v8a.release.tar.xz
-bin-sha: a6ecd95064e5c76318dad4156656abf12d83b98c7ed30ca0ddf57bd955396f94
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/libxau-1.0.12-android-33-arm64-v8a.release.tar.xz
+bin-sha: 04763ec9caa6cf07853cde8e26b80b35be4e469b8de7e8605204e73ef49289d9

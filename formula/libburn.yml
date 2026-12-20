@@ -1,5 +1,5 @@
 summary: Library for writing preformatted data onto optical media e.g. CD, DVD and BD (Blu-Ray)
 webpage: https://www.libburnia-project.org
 version: 1.5.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libburn-1.5.2-android-33-arm64-v8a.release.tar.xz
-bin-sha: 70c83ee0af1dc99b037ec455b4b54cf420c070ea814167133e455c27ec96c651
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/libburn-1.5.2-android-33-arm64-v8a.release.tar.xz
+bin-sha: cd37529d9c2f5d7270fd5e02fa3cc72e51ce81db24262fcec20904b6393e0f8f

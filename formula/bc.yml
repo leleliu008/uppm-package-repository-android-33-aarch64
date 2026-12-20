@@ -1,5 +1,5 @@
 summary: Arbitrary precision numeric processing language
 webpage: https://www.gnu.org/software/bc
 version: 1.08.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/bc-1.08.2-android-33-arm64-v8a.release.tar.xz
-bin-sha: f2bfe0dca1d349f35954f49fe57f091d1f1813b60c8bf704ae0ef90a8f08f171
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/bc-1.08.2-android-33-arm64-v8a.release.tar.xz
+bin-sha: 2e186d78d22c39161030f6adf9bb1a1aae372fbf72d0d44b8632cd1c85c99e63

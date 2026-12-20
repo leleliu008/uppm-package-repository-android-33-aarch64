@@ -1,5 +1,5 @@
 summary: Find files with SQL-like queries
 webpage: https://github.com/jhspetersson/fselect
 version: 0.10.5
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/fselect-0.10.5-android-33-arm64-v8a.release.tar.xz
-bin-sha: 668edafd9c51c1cc40dbec9c96802c804f9ab84538fa230d05124f6c0bcbb14f
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/fselect-0.10.5-android-33-arm64-v8a.release.tar.xz
+bin-sha: c9a83d2b22af406160f712ecb127af9519292b7aa8f6d5936937ebea05088128

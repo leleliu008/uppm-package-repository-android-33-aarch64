@@ -1,5 +1,5 @@
 summary: A command-line tool to generate compilation database for clang tooling
 webpage: https://github.com/rizsotto/Bear
-version: 4.2.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/bear-4.2.4-android-33-arm64-v8a.release.tar.xz
-bin-sha: ba98cb4b0f24d67a3c30338ab5b972a74063a5f46d30b5e0ea597226af96c4d0
+version: 4.3.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/bear-4.3.1-android-33-arm64-v8a.release.tar.xz
+bin-sha: ee13306a46d00da30d1d5a41fd871e45f7d92b7a9601892b93f9adea57ba6f05

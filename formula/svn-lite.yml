@@ -1,5 +1,5 @@
 summary: A minimalist svn client to checkout/update Subversion repositories
 webpage: https://github.com/rofl0r/svn-lite
 version: 1.09
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/svn-lite-1.09-android-33-arm64-v8a.release.tar.xz
-bin-sha: c0148cecabc53bc5709affb89d9e298af1958775bf513aea2f3aba732d338288
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/svn-lite-1.09-android-33-arm64-v8a.release.tar.xz
+bin-sha: 983517407ac3125023b1ed8f4b1f6cbae50c6ccabffb693b31fb023fcdb68732

@@ -1,5 +1,5 @@
 summary: A small, fast, self-contained, high-reliability, full-featured, SQL database engine written in C
 webpage: https://sqlite.org/
-version: 3.54.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libsqlite3-3.54.1-android-33-arm64-v8a.release.tar.xz
-bin-sha: 29e78567608e5ce5952b681086edd50021729386a4b554d22eb3b4eaee5e971f
+version: 3.55.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/libsqlite3-3.55.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: 08ce2b9a38194a303861096fecfacc716d7a7c3a8740adf49162d62631c35538

@@ -1,5 +1,5 @@
 summary: HTTP/2 C Library
 webpage: https://nghttp2.org/
 version: 1.71.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/nghttp2-1.71.0-android-33-arm64-v8a.release.tar.xz
-bin-sha: 17f0f82e8e620161a7095efec1433844a8ae210fd0839265f70d31ab2ea13efd
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/nghttp2-1.71.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: b4d7425051a8c10359e223c3167bf89df25f158b8c0041e2a59698d319fb747d

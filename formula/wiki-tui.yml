@@ -1,0 +1,5 @@
+summary: A simple and easy to use Wikipedia Text User Interface
+webpage: https://github.com/Builditluc/wiki-tui
+version: 0.9.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/wiki-tui-0.9.2-android-33-arm64-v8a.release.tar.xz
+bin-sha: d2c21b5110190ba8ef9d46096554bc89d20273bb3bb4e4f89f64ab964e8ed0e8

@@ -1,5 +1,5 @@
 summary: International domain name library (IDNA2008, Punycode and TR46)
 webpage: https://www.gnu.org/software/libidn/#libidn2
 version: 2.3.8
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libidn2-2.3.8-android-33-arm64-v8a.release.tar.xz
-bin-sha: d544431d813489616d6a08d1b93cdc9e45884b6401134447b0538c9291b2daab
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/libidn2-2.3.8-android-33-arm64-v8a.release.tar.xz
+bin-sha: f32c1b9dd7d89640c3f5eb0668c0bd130ef1af77f2b14f21c6e59c3715c4d2ff

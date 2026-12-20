@@ -1,5 +1,5 @@
 summary: Portable SCTP userland stack
 webpage: https://github.com/sctplab/usrsctp
 version: 0.9.5.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libusrsctp-0.9.5.0-android-33-arm64-v8a.release.tar.xz
-bin-sha: 137de3e0e450f2acd832576be68296c25e0d48ce3d06fb1904a19f30d5572522
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/libusrsctp-0.9.5.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: c0f7eae15e510d10cfe8e37a15c51aed6c8411e3195c494837f35a5b672263a1

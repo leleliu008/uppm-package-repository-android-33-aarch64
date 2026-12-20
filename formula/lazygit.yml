@@ -1,5 +1,5 @@
 summary: A simple terminal UI for git commands
 webpage: https://github.com/jesseduffield/lazygit
-version: 0.67.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/lazygit-0.67.0-android-33-arm64-v8a.release.tar.xz
-bin-sha: c8c25c47d9b35e263871af473844ad7b39e0d89366a3a8bf5056a1eb3cf80969
+version: 0.68.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/lazygit-0.68.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: 10375d8e4b0fff3bdff115283fc4527f4b508eb3e403292011340d32fdec2904

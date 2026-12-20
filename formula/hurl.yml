@@ -1,5 +1,5 @@
 summary: Run and Test HTTP Requests with plain text and curl
 webpage: https://hurl.dev
 version: 8.1.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/hurl-8.1.0-android-33-arm64-v8a.release.tar.xz
-bin-sha: 8355c7737e0bae3820c7d1937a21e6668995a40b4eef72564309268d069f10da
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/hurl-8.1.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: b4bdf1ae3dd2e451ff72cae78ada139c9e1294264e07d20d9e4be51dd93ba92e

@@ -1,5 +1,5 @@
 summary: grpc plugins
 webpage: https://grpc.io/
 version: 1.85.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/grpc-plugins-1.85.4-android-33-arm64-v8a.release.tar.xz
-bin-sha: fe0af305d9d3f8c6f547496a4f826c4aa8042e3d53ae2ec4a0881b5a4233c57b
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/grpc-plugins-1.85.4-android-33-arm64-v8a.release.tar.xz
+bin-sha: f44da5b703a7ab0235b08b9b766313601ec15daf4f33bcec6496b3d9a4505370

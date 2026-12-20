@@ -1,5 +1,5 @@
 summary: A text-based web browser
 webpage: https://invisible-island.net/lynx/
 version: 2.9.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/lynx-2.9.3-android-33-arm64-v8a.release.tar.xz
-bin-sha: 63ba9308f5558d75a03c84a1339af065733d629bfa1e7d57f3863b28d16b1fc2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/lynx-2.9.3-android-33-arm64-v8a.release.tar.xz
+bin-sha: ce7033c661e0ccfa8ea42180618baad9a63dd357561cbf59eb3cdfbe6bfd72cb

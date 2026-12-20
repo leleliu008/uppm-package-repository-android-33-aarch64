@@ -1,5 +1,5 @@
 summary: C library for manipulating Unicode strings
 webpage: https://www.gnu.org/software/libunistring
 version: 1.5
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libunistring-1.5-android-33-arm64-v8a.release.tar.xz
-bin-sha: 4c1f93348e3eba1c9c639831d77f05ac5f0de3ed0316b258622db4f3391601a8
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/libunistring-1.5-android-33-arm64-v8a.release.tar.xz
+bin-sha: b19154893e661a86059a03d7c8ce7b2f72905f6e5bc9f7b912e01e0a25b21644

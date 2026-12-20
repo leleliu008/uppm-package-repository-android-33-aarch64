@@ -1,5 +1,5 @@
 summary: Double-Array Trie Library
 webpage: https://linux.thai.net/~thep/datrie/datrie.html
 version: 0.2.14
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libdatrie-0.2.14-android-33-arm64-v8a.release.tar.xz
-bin-sha: 54889f239f30ff3d959b3af5d4386eb934efd1d5a594e8d89ce0cee876382dea
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/libdatrie-0.2.14-android-33-arm64-v8a.release.tar.xz
+bin-sha: dd35b4044ae8a527fd96019034ee82616b3bd26a7f7a4e7ab1de8385ac3a0dbc

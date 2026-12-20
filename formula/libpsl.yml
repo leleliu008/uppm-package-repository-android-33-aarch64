@@ -1,5 +1,5 @@
 summary: C library for the Public Suffix List
 webpage: https://rockdaboot.github.io/libpsl
 version: 0.23.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libpsl-0.23.3-android-33-arm64-v8a.release.tar.xz
-bin-sha: 560518ec80d08eae20c8710cf21aa8d599d1724a95c2faf996d9a3213d6a363a
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/libpsl-0.23.3-android-33-arm64-v8a.release.tar.xz
+bin-sha: eba5209dc2be6d17eb1050d8817b8f082fef5a48d5f9ce88082a19a46ba4f806

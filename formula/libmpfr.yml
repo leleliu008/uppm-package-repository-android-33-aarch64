@@ -1,5 +1,5 @@
 summary: C library for multiple-precision floating-point computations
 webpage: https://www.mpfr.org/
 version: 4.2.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/libmpfr-4.2.2-android-33-arm64-v8a.release.tar.xz
-bin-sha: 198a4f401e41f601ed06ed55e8721ba308d0560ea1c26f37eb8980848b94a9fa
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/libmpfr-4.2.2-android-33-arm64-v8a.release.tar.xz
+bin-sha: 5382c03166490be8912132ee3c061f8f3ecddcaeaa4b87a642607aca35937fe8

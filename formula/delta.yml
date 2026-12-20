@@ -1,5 +1,5 @@
 summary: A syntax-highlighting pager for git and diff output
 webpage: https://github.com/dandavison/delta
-version: 0.23.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/delta-0.23.0-android-33-arm64-v8a.release.tar.xz
-bin-sha: 6cbdae91459d3d4b1711093223241a5aff94ebfa3027cdee0fc56edb15a4cc30
+version: 0.25.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/delta-0.25.0-android-33-arm64-v8a.release.tar.xz
+bin-sha: 94e4decf6e410655f095f72e7263446ab60ee7ee9bcc6ddf2f4ad845012aa17e

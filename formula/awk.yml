@@ -1,5 +1,5 @@
 summary: Text processing scripting language
 webpage: https://www.cs.princeton.edu/~bwk/btl.mirror/
 version: 20261106
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/awk-20261106-android-33-arm64-v8a.release.tar.xz
-bin-sha: 11c96d9edd5fdf7e17bac834dd8f40f125f9e7154b7f13c8ab0a1fc2dea01c2f
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/awk-20261106-android-33-arm64-v8a.release.tar.xz
+bin-sha: 6c23967c690bff225f9ec5fd16e37ddba9f1c03fc3762c36ad47a069fcd0160a

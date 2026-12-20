@@ -1,5 +1,5 @@
 summary: GNU PIC Utilities
 webpage: https://gputils.sourceforge.io/
 version: 1.5.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.03.1/gputils-1.5.2-android-33-arm64-v8a.release.tar.xz
-bin-sha: 9fba5b0eeb31383e413dc92e7a7716a898df89a38e24474f21b2250bdd975bec
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-33-aarch64/releases/download/2026.12.20.1/gputils-1.5.2-android-33-arm64-v8a.release.tar.xz
+bin-sha: ab64a3fa432d90b7453c8ac75e1c9c147bba5b4890d9ca4c68f35343ec5e5672
